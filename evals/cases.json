@@ -1,0 +1,10 @@
+[
+  {"issues": ["stale_sync", "noncompliant"], "first_issue": "stale_sync"},
+  {"issues": ["stale_sync", "bitlocker_off"], "first_issue": "stale_sync"},
+  {"issues": ["stale_sync", "os_outdated"], "first_issue": "stale_sync"},
+  {"issues": ["noncompliant", "bitlocker_off"], "first_issue": "bitlocker_off"},
+  {"issues": ["noncompliant", "os_outdated"], "first_issue": "os_outdated"},
+  {"issues": ["bitlocker_off", "os_outdated"], "first_issue": "bitlocker_off"},
+  {"issues": ["noncompliant", "bitlocker_off", "os_outdated"], "first_issue": "bitlocker_off"},
+  {"issues": ["stale_sync", "noncompliant", "bitlocker_off", "os_outdated"], "first_issue": "stale_sync"}
+]
