@@ -1,0 +1,7 @@
+{
+  "stale_after_days": 7,
+  "minimum_windows_version": "10.0.26100",
+  "failed_compliance_states": ["noncompliant", "error", "conflict"],
+  "high_severity_issues": ["bitlocker_off"],
+  "high_severity_issue_count": 3
+}

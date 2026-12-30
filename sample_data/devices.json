@@ -1,0 +1,41 @@
+{
+  "sampleTime": "2026-12-30T06:00:00Z",
+  "value": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "deviceName": "LAPTOP-001",
+      "operatingSystem": "Windows",
+      "osVersion": "10.0.26200.1000",
+      "complianceState": "compliant",
+      "isEncrypted": true,
+      "lastSyncDateTime": "2026-12-30T02:15:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "deviceName": "LAPTOP-002",
+      "operatingSystem": "Windows",
+      "osVersion": "10.0.26100.1000",
+      "complianceState": "noncompliant",
+      "isEncrypted": false,
+      "lastSyncDateTime": "2026-12-29T18:40:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "deviceName": "KIOSK-017",
+      "operatingSystem": "Windows",
+      "osVersion": "10.0.19045.1000",
+      "complianceState": "compliant",
+      "isEncrypted": true,
+      "lastSyncDateTime": "2026-12-01T09:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "deviceName": "LAPTOP-004",
+      "operatingSystem": "Windows",
+      "osVersion": "10.0.26100.1000",
+      "complianceState": "inGracePeriod",
+      "isEncrypted": true,
+      "lastSyncDateTime": "2026-12-30T04:05:00Z"
+    }
+  ]
+}
