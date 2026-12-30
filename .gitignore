@@ -1,0 +1,19 @@
+# Python working files
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Output that can contain device names
+incidents/
+real_data/
+
+# Secrets and local settings
+.env
+local.settings.json
+*.pem
+*.pfx
+
+# Files macOS creates by itself
+.DS_Store
