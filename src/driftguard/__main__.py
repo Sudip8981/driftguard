@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from driftguard.drift import find_drift, parse_time
+from driftguard.incidents import record_incidents
 
 
 def read_json(path):
@@ -22,6 +23,10 @@ def main():
     for finding in findings:
         issues = ", ".join(finding["issues"])
         print(f"  [{finding['severity']}] {finding['deviceName']}: {issues}")
+
+    print("Incidents:")
+    for incident_id, action in record_incidents(devices, findings, "incidents", now):
+        print(f"  {incident_id} {action}")
 
 
 if __name__ == "__main__":
