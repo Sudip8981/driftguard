@@ -25,3 +25,12 @@ jobs:
         run: python -m pytest -q
       - name: Run the demo with sample data
         run: python -m driftguard
+
+  repair-scripts:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test the repair scripts
+        shell: pwsh
+        run: Invoke-Pester -Path remediation -CI
